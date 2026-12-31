@@ -1,0 +1,6 @@
+@ScalarDemo.Api_HostAddress = http://localhost:5073
+
+GET {{ScalarDemo.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
